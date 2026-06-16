@@ -30,6 +30,7 @@ Previously, I worked at JPMorgan Chase, where I engineered production systems fo
 ## Currently
 
 - Pursuing my MS in Computer Science at Penn
+- Working as a Research Assistant for Penn Medicine, developing a voice bot for cognitive impairment screening in older adults
 - Building AI, ML, and full-stack systems across LLMs, HCI, and applied data workflows
 - Exploring AI Engineer and Software Engineer roles where I can build reliable, user-centered intelligent systems
 
